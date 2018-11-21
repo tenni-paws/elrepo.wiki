@@ -6,4 +6,4 @@
 
 2. [Базовый вход в вим](https://github.com/tenni-paws/wiki/wiki/Базовый-вход-в-VIM) | Enter VIM | create 29.10.2017 | last edited 29.10.2017
 
-3. Красивый терминал | Beautiful Terminal | create 23.07.2018 |  last edited 23.07.2018
+3. [Красивый терминал](https://github.com/tenni-paws/wiki/wiki/Красивый-терминал) | Beautiful Terminal | create 23.07.2018 |  last edited 23.07.2018
