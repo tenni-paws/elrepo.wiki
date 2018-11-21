@@ -12,7 +12,7 @@
 
 Видеокарта AMD. 
 
-NVidia тоже подойдет, но нужны небольшие костыли, версия qemu 2.7+ и следовать шагам отсюда https://wiki.archlinux.org/index.php/PCI_passthrough_via_OVMF#%22Error_43:_Driver_failed_to_load%22_on_Nvidia_GPUs_passed_to_Windows_VMs
+nvidia тоже подойдет, но нужны небольшие костыли, версия qemu 2.7+ и следовать шагам отсюда https://wiki.archlinux.org/index.php/PCI_passthrough_via_OVMF#%22Error_43:_Driver_failed_to_load%22_on_Nvidia_GPUs_passed_to_Windows_VMs
 
 Две клавиатуры и две мышки, для удобства, потому что по началу будет сложно переключаться между девайсами.
 Windows 10 для DX12
