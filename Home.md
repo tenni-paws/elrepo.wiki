@@ -1,6 +1,6 @@
 Решил перенести бложик сюда.
 
-About me
+[About me](https://github.com/tenni-paws/wiki/wiki/About)
 
 1. Проброс видеокарты в убунту | GPU Passthrough Ubuntu 16.04 | create 08.08.2017 | last edited 21.11.2018
 
