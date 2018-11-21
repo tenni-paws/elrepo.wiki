@@ -1,97 +1,75 @@
 NetSec DevOps Engineer
 
-**Skills:**
+## Skills:
 
-**Linux, prefer debian**
-
+### Linux, prefer debian
 RedHat Linux, Ubuntu. 
 Patching kernel with some interesting security projects - grsecurity, patch-o-matic, etc.
 
-**DDoS Protection L3/L7 and L7 layer**
-
+### DDoS Protection L3/L7 and L7 layer
 netfilter, kernel, loadbalancers, custom netfilter modules, netflow(some opensource projects), cdn, add auth cookies to application and more.
 
-**Containers**
-
+### Containers
 Docker, Docker Swarm(HA Cluster), LXD, LXC, nspawn.
 
-**Databases**
-
+### Databases
 MySQL(Galera plugin, ProxySQL mysql proxy), MariaDB, Elasticsearch (HA Cluster), Redis, MongoDB (Cluster with sharding)
 
-**LoadBalancers**
-
+### LoadBalancers
 traefik (swarm integration), haproxy, nginx
 
-**App web server**
-
+### App web server
 docker with nodejs, nginx php-fpm and more.
 
-**Mail**
-
+### Mail
 postfix or simple prepared solutions.
 
-**Fs**
-
+### Fs
 xfs, ext4, zfs
 
-**Lang**
-
+### Lang
 Python, bash, Java
 
-**Virtualization**
-
+### Virtualization
 QEMU-KVM, VMWare
 
-**Source control**
-
+### Source control
 Gitlab
 
-**CI/CD**
-
+### CI/CD
 TravisCI, TeamCity, Gitlab
 
-**Security Monitor**
-
+### Security Monitor
 OSSEC
 
-**Issue tracker**
-
+### Issue tracker
 Youtrack
 Wrote some workflows for helpdesk with automation task states
 
-**Logging**
-
+### Logging
 ELK stack
 
-**Monitoring**
-
+### Monitoring
 Prometheus stack (grafana, prometheus, unsee, alertmanager), Zabbix
 
-**Deploy**
-
+### Deploy
 Ansible, Python scripts, bash scripts, AWX, Ansible Tower, Semaphore
 
-**Cloud**
-
+### Cloud
 AWS, Digital Ocean, Azure, GCP
 
-**Code as Infrastructure**
-
+### Code as Infrastructure
 Terraform, Cloudformation
 
-**Scheduler**
-
+### Scheduler
 Apache Airflow
 
-**Contacts**
-
+### Contacts
 Telegram: @tenni
 
 Mail: hub@tenni.me
 
-**Hobbies**
-
+### Hobbies
 Telegram Linux Chat: https://t.me/linux_flood
 
 Minecraft server: https://royalpub.net
