@@ -22,7 +22,7 @@ traefik (swarm integration), haproxy, nginx
 docker with nodejs, nginx php-fpm and more.
 
 ### Mail
-postfix or simple prepared solutions.
+postfix or simple complete solutions.
 
 ### Fs
 xfs, ext4, zfs
