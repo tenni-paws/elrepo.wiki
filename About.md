@@ -24,7 +24,7 @@ docker with nodejs, nginx php-fpm and more.
 ### Mail
 postfix or simple complete solutions.
 
-### Fs
+### FS
 xfs, ext4, zfs
 
 ### Lang
