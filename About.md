@@ -10,7 +10,7 @@ Patching kernel with some interesting security projects - grsecurity, patch-o-ma
 netfilter, kernel, loadbalancers, custom netfilter modules, netflow(some opensource projects), cdn, add auth cookies to application and more.
 
 ### Containers
-Kubernetes(multiple region cluster with autoscaling), Docker, Docker Swarm(HA Cluster), LXD, LXC, nspawn.
+Kubernetes(multiple region clusters with autoscaling), Docker, Docker Swarm(HA Cluster), LXD, LXC, nspawn.
 
 ### Databases
 MySQL(Galera plugin, ProxySQL mysql proxy), MariaDB, Elasticsearch (HA Cluster), Redis (sentinel, broker), MongoDB (Cluster with sharding), PostgreSQL
