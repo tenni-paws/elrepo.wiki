@@ -10,60 +10,63 @@ Patching kernel with some interesting security projects - grsecurity, patch-o-ma
 netfilter, kernel, loadbalancers, custom netfilter modules, netflow(some opensource projects), cdn, add auth cookies to application and more.
 
 ### Containers
-Kubernetes, Docker, Docker Swarm(HA Cluster), LXD, LXC, nspawn.
+Kubernetes(multiple region cluster with autoscaling), Docker, Docker Swarm(HA Cluster), LXD, LXC, nspawn.
 
 ### Databases
-MySQL(Galera plugin, ProxySQL mysql proxy), MariaDB, Elasticsearch (HA Cluster), Redis, MongoDB (Cluster with sharding)
+MySQL(Galera plugin, ProxySQL mysql proxy), MariaDB, Elasticsearch (HA Cluster), Redis (sentinel, broker), MongoDB (Cluster with sharding), PostgreSQL
 
 ### LoadBalancers
-traefik (swarm integration), haproxy, nginx
+multiple ingresses for k8s, traefik (swarm integration), haproxy, nginx
 
 ### App web server
-docker with nodejs, nginx php-fpm and more.
+docker with anything inside, like a nodejs, serve, php-fpm etc.
 
 ### Mail
 postfix or simple complete solutions.
 
 ### FS
-xfs, ext4, zfs
+xfs, ext4, zfs, csi drivers for k8s, etc.
 
 ### Lang
-Python, bash, Java
+Python, bash, Java, GO
 
 ### Virtualization
 QEMU-KVM, VMWare
 
 ### Source control
-Gitlab
+Gitlab, Github (as a service)
 
 ### CI/CD
-TravisCI, TeamCity, Gitlab
+TravisCI, TeamCity, Gitlab, DroneCI
 
 ### Security Monitor
-OSSEC
+OSSEC, auditbeat, rsyslog with scripts
 
 ### Issue tracker
-Youtrack
+Youtrack and anything in cloud
 
-Wrote some workflows for helpdesk with automation task states
+Wrote some workflows for youtrack helpdesk with automation task states
 
 ### Logging
-ELK stack
+ELK stack, rsyslog
 
 ### Monitoring
-Prometheus stack (grafana, prometheus, unsee, alertmanager), Zabbix
+Prometheus stack (grafana, prometheus, unsee, alertmanager, karma, pushgateway), Zabbix
 
 ### Deploy
-Ansible, Python scripts, bash scripts, AWX, Ansible Tower, Semaphore
+Ansible, Python scripts, bash scripts, AWX, Ansible Tower, Semaphore, Golang scripts
 
 ### Cloud
-AWS, Digital Ocean, Azure, GCP
+AWS, Digital Ocean, Azure, GCP, Hetzner cloud, Alibaba, Huawei cloud
 
 ### Code as Infrastructure
-Terraform, Cloudformation
+Terraform, Cloudformation, Ansible
 
 ### Scheduler
-Apache Airflow
+Apache Airflow, Kubeflow, K8S cronjob
+
+### Other
+HIPAA and GDPR compliance
 
 ### Contacts
 Telegram: @tenni
