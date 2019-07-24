@@ -25,7 +25,7 @@ docker with anything inside, like a nodejs, serve, php-fpm etc.
 postfix or simple complete solutions.
 
 ### FS
-xfs, ext4, zfs, csi drivers for k8s, etc.
+xfs, ext4, zfs, fuse, csi drivers for k8s, etc.
 
 ### Lang
 Python, bash, Java, GO
