@@ -63,7 +63,7 @@ AWS, Digital Ocean, Azure, GCP, Hetzner cloud, Alibaba, Huawei cloud
 Terraform, Cloudformation, Ansible
 
 ### Scheduler
-Apache Airflow, Kubeflow, K8S cronjob
+Apache Airflow, Kubeflow, K8s cronjob
 
 ### Other
 HIPAA and GDPR compliance
