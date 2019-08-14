@@ -16,7 +16,7 @@ Kubernetes(multiple region clusters with autoscaling), Docker, Docker Swarm(HA C
 MySQL(Galera plugin, ProxySQL mysql proxy), MariaDB, Elasticsearch (HA Cluster), Redis (sentinel, broker), MongoDB (Cluster with sharding), PostgreSQL
 
 ### LoadBalancers
-multiple ingresses for k8s, traefik (swarm integration), haproxy, nginx
+multiple ingresses for k8s, traefik (swarm integration), haproxy, nginx, istio
 
 ### App web server
 docker with anything inside, like a nodejs, serve, php-fpm etc.
