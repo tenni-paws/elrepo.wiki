@@ -57,7 +57,7 @@ Prometheus stack (grafana, prometheus, unsee, alertmanager, karma, pushgateway),
 Ansible, Python scripts, bash scripts, AWX, Ansible Tower, Semaphore, Golang scripts
 
 ### Cloud
-AWS, Digital Ocean, Azure, GCP, Hetzner cloud, Alibaba, Huawei cloud
+AWS, Digital Ocean, Azure, GCP, Hetzner cloud, Alibaba, Huawei cloud, Yandex Cloud, Mailru Cloud Solutions
 
 ### Code as Infrastructure
 Terraform, Cloudformation, Ansible
